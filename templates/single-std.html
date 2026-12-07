@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Details</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2, #f093fb);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            color: white;
+            text-align: center;
+            font-size: 30px;
+            text-shadow: 2px 2px 5px #333;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            width: 350px;
+            background: white;
+            border-radius: 18px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 4px solid #764ba2;
+        }
+
+        .card h2 {
+            color: #6a11cb;
+            font-size: 24px;
+            margin: 18px 0;
+        }
+
+        .card p {
+            text-align: left;
+            padding: 10px;
+            margin: 8px 0;
+            background: #f3eaff;
+            border-radius: 7px;
+            color: #333;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .present {
+            color: green !important;
+            background: #d4edda !important;
+        }
+
+        .absent {
+            color: red !important;
+            background: #f8d7da !important;
+        }
+
+        .home-btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 30px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .home-btn:hover {
+            background: #e91e63;
+            transform: scale(1.05);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>🎓 Details of Student {{std[1]}}</h1>
+
+    <div class="card">
+
+        <img src="{{std[6]}}" alt="Student Image">
+
+        <h2>{{std[1]}}</h2>
+
+        <p>👤 Name : {{std[1]}}</p>
+
+        <p>🎂 Age : {{std[2]}}</p>
+
+        <p>⚧ Gender : {{std[3]}}</p>
+
+        <p>📊 Marks : {{std[4]}}</p>
+
+        <p>📚 Course : {{std[5]}}</p>
+
+        {% if std[7] %}
+            <p class="present">● Status : PRESENT</p>
+        {% else %}
+            <p class="absent">● Status : ABSENT</p>
+        {% endif %}
+
+        <a href="/" class="home-btn">🏠 GO TO HOME</a>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,227 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New Students</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2, #f093fb);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        form {
+            background-color: white;
+            padding: 30px;
+            width: 350px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            text-align: center;
+            color: #6a11cb;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            margin-bottom: 5px;
+            color: #333;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            box-sizing: border-box;
+            outline: none;
+            font-size: 14px;
+        }
+
+        input:focus, select:focus {
+            border-color: #764ba2;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 22px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: linear-gradient(90deg, #f093fb, #764ba2);
+            transform: scale(1.03);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <form action="/student/edit/{{std}}" method="POST">
+
+        <h2>EDIT STUDENT</h2>
+
+        <label>Name:</label>
+        <input type="text" name="name" placeholder="Enter student name" value="{{std[1]}}">
+
+        <label>Age:</label>
+        <input type="text" name="age" placeholder="Enter age" value="{{std[2]}}">
+
+        <label>Gender:</label>
+        <input type="text" name="gender" placeholder="Enter gender" value="{{std[3]}}">
+
+        <label>Marks:</label>
+        <input type="text" name="marks" placeholder="Enter marks" value="{{std[4]}}">
+
+        <label>Course:</label>
+        <input type="text" name="course" placeholder="Enter course" value="{{std[5]}}">
+
+        <label>Image:</label>
+        <input type="text" name="image" placeholder="Enter image path" value="{{std[6]}}">
+
+        <label>Status:</label>
+        <select name="status">
+            <option value="1">Present</option>
+            <option value="0">Absent</option>
+        </select>
+
+        <button type="submit">EDIT STUDENT</button>
+
+    </form>
+
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New Students</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2, #f093fb);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        form {
+            background-color: white;
+            padding: 30px;
+            width: 350px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            text-align: center;
+            color: #6a11cb;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            margin-bottom: 5px;
+            color: #333;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            box-sizing: border-box;
+            outline: none;
+            font-size: 14px;
+        }
+
+        input:focus, select:focus {
+            border-color: #764ba2;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 22px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: linear-gradient(90deg, #f093fb, #764ba2);
+            transform: scale(1.03);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <form action="/student/edit/{{std[0]}}" method="POST">
+
+        <h2>EDIT STUDENT</h2>
+
+        <label>Name:</label>
+        <input type="text" name="name" placeholder="Enter student name" value="{{std[1]}}">
+
+        <label>Age:</label>
+        <input type="text" name="age" placeholder="Enter age" value="{{std[2]}}">
+
+        <label>Gender:</label>
+        <input type="text" name="gender" placeholder="Enter gender" value="{{std[3]}}">
+
+        <label>Marks:</label>
+        <input type="text" name="marks" placeholder="Enter marks" value="{{std[4]}}">
+
+        <label>Course:</label>
+        <input type="text" name="course" placeholder="Enter course" value="{{std[5]}}">
+
+        <label>Image:</label>
+        <input type="text" name="image" placeholder="Enter image path" value="{{std[6]}}">
+
+        <label>Status:</label>
+        <select name="status">
+            <option value="1">Present</option>
+            <option value="0">Absent</option>
+        </select>
+
+        <button type="submit">EDIT STUDENT</button>
+
+    </form>
+
+</body>
+</html>
+
